@@ -1,0 +1,48 @@
+#CONTORNO{
+    background-color: #1F6F5F;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 50px;
+    color: #eee7e7;
+    text-align: center;
+}
+#CABEZERA {
+    background-color: #2FA084;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+    color: aliceblue;
+    text-align: center;
+    height: 20px%;
+}
+#DERECHA {
+    background-color: #6FCF97;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: bisque;
+    text-align: center;
+    float: right;
+    width: 50%;
+    height: 50%;
+}
+#IZQUIERDA {
+    background-color: #408A71;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: antiquewhite;
+    text-align: center;
+    float: left;
+    width: 50%;
+    height: 50%;
+}
+#PIE {
+    background-color: #EEEEEE;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #285A48;
+    text-align: center;
+}
+ul {
+    list-style: none;
+}
+li {
+    display: inline-block;
+}
+img{
+    max-width: 100%;
+}
